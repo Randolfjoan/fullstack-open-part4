@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+dist
+**/dist
+coverage
+.git
+.github
+*.log
+verify_out.txt
+test_out.txt
+lint_out.txt
+.env
